@@ -1,4 +1,4 @@
-12
+0
 - **`charts/`**: Helm charts and deployment configurations for the stack.
 
 - **`golden-container-images/`**: Docker golden images for Node.js and Rust environments used as base images by the stack.
